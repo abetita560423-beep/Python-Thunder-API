@@ -1,0 +1,30 @@
+[
+  {
+    "product_name": "Classic Burger",
+    "category": "Burgers",
+    "quantity_sold": 45,
+    "unit_price": 89.00,
+    "sale_date": "2026-12-15"
+  },
+  {
+    "product_name": "Crispy Fries",
+    "category": "Sides",
+    "quantity_sold": 60,
+    "unit_price": 55.00,
+    "sale_date": "2026-12-15"
+  },
+  {
+    "product_name": "Fried Chicken Meal",
+    "category": "Meals",
+    "quantity_sold": 30,
+    "unit_price": 125.00,
+    "sale_date": "2026-12-15"
+  },
+  {
+    "product_name": "Iced Tea",
+    "category": "Drinks",
+    "quantity_sold": 12,
+    "unit_price": 45.00,
+    "sale_date": "2026-12-15"
+  }
+]
